@@ -59,7 +59,7 @@ inputBuscar.addEventListener("keypress", function(event) {
     }
 });
 
-//estrellas las divide en 2 para hacer calificacion de hasta 5
+//estrellas
 function mostrarEstrellas(puntuacion) {
     const numeroEstrellas = puntuacion / 2;
     const estrellasLlenas = Math.floor(numeroEstrellas);
@@ -85,7 +85,7 @@ function mostrarEstrellas(puntuacion) {
 
 
 
-//muestra los detalles
+//muestra los detalles offcanvas
 
 function mostrarDetallesPelicula(pelicula) {
     document.getElementById('offcanvasTitle').textContent = pelicula.title;
